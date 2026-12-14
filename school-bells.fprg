@@ -1,0 +1,66 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="school-exam"/>
+        <attribute name="authors" value="Asus"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-15 02:27:50 "/>
+        <attribute name="created" value="QXN1cztERVNLVE9QLVVJNFRGR0Y7MjAyNi0xMi0xMjsiMTE6NTY6MTMgIjsyNjg4"/>
+        <attribute name="edited" value="QXN1cztERVNLVE9QLVVJNFRGR0Y7MjAyNi0xMi0xNTsiMDI6Mjc6NTAgIjs2OzI4MDM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="hour, minute, lenght, pause, lessons, t, i" type="Integer" array="False" size=""/>
+            <declare name="startt, endt" type="String" array="False" size=""/>
+            <input variable="hour"/>
+            <while expression="hour &lt; 7 or hour &gt; 12">
+                <if expression="hour &lt; 7 or hour &gt; 12">
+                    <then>
+                        <output expression="&quot;&#1063;&#1072;&#1089; &#1086;&#1090; 7 &#1076;&#1086; 12&quot;" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <input variable="hour"/>
+            </while>
+            <input variable="minute"/>
+            <input variable="lenght"/>
+            <input variable="pause"/>
+            <input variable="lessons"/>
+            <assign variable="t" expression="hour * 60 + minute"/>
+            <for variable="i" start="1" end="lessons" direction="inc" step="1">
+                <if expression="t% 60 &lt; 10">
+                    <then>
+                        <assign variable="startt" expression="(t-t%60)/60 &amp; &quot;:0&quot; &amp; t %60"/>
+                    </then>
+                    <else>
+                        <assign variable="startt" expression="(t-t%60)/60 &amp; &quot;:&quot; &amp; t %60"/>
+                    </else>
+                </if>
+                <if expression="(t + lenght) % 60 &lt; 10">
+                    <then>
+                        <assign variable="endt" expression="((t + lenght) - (t + lenght) % 60) / 60 &amp; &quot;:0&quot; &amp; (t + lenght) % 60"/>
+                    </then>
+                    <else>
+                        <assign variable="endt" expression="((t + lenght) - (t + lenght) % 60) / 60 &amp; &quot;:&quot; &amp; (t + lenght) % 60"/>
+                    </else>
+                </if>
+                <if expression="i &lt; lessons">
+                    <then>
+                        <if expression="i = 3">
+                            <then>
+                                <assign variable="t" expression="t+lenght+pause*2"/>
+                            </then>
+                            <else>
+                                <assign variable="t" expression="t+lenght+pause"/>
+                            </else>
+                        </if>
+                    </then>
+                    <else/>
+                </if>
+                <output expression="&quot;&#1059;&#1088;&#1086;&#1082; &quot; &amp; i &amp; &quot;: &quot; &amp; startt &amp; &quot; - &quot; &amp; endt" newline="True"/>
+            </for>
+            <output expression="&quot;&#1055;&#1086;&#1089;&#1083;&#1077;&#1076;&#1085;&#1080;&#1081; &#1079;&#1074;&#1086;&#1085;&#1086;&#1082;: &quot; &amp; endt" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
