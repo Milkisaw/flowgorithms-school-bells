@@ -4,16 +4,17 @@
         <attribute name="name" value="school-bells"/>
         <attribute name="authors" value="Asus"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-17 04:03:50 "/>
+        <attribute name="saved" value="2026-12-17 04:07:57 "/>
         <attribute name="created" value="QXN1cztERVNLVE9QLVVJNFRGR0Y7MjAyNi0xMi0xNzsiMDM6MzQ6MTkgIjsyNjk2"/>
         <attribute name="edited" value="QXN1cztERVNLVE9QLVVJNFRGR0Y7MjAyNi0xMi0xNzsiMDM6MzU6MzMgIjsxO0FzdXM7REVTS1RPUC1VSTRURkdGOzIwMjYtMTItMTI7IjExOjU2OjEzICI7c2Nob29sLWJlbGxzLmZwcmc7NzMwNw=="/>
-        <attribute name="edited" value="QXN1cztERVNLVE9QLVVJNFRGR0Y7MjAyNi0xMi0xNzsiMDQ6MDM6NTAgIjsyOzI3OTc="/>
+        <attribute name="edited" value="QXN1cztERVNLVE9QLVVJNFRGR0Y7MjAyNi0xMi0xNzsiMDQ6MDc6NTcgIjszOzI4MDk="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
             <declare name="hour, minute, lenght, pause, lessons, t, i" type="Integer" array="False" size=""/>
             <declare name="startt, endt" type="String" array="False" size=""/>
+            <output expression="&quot;&#1047;&#1076;&#1088;&#1072;&#1089;&#1090;&#1074;&#1091;&#1081;&#1090;&#1077;!&quot;" newline="True"/>
             <input variable="hour"/>
             <while expression="hour &lt; 7 or hour &gt; 12">
                 <if expression="hour &lt; 7 or hour &gt; 12">
