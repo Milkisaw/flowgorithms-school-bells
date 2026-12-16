@@ -1,12 +1,13 @@
 <?xml version="1.0"?>
 <flowgorithm fileversion="4.2">
     <attributes>
-        <attribute name="name" value="school-exam"/>
+        <attribute name="name" value="school-bells"/>
         <attribute name="authors" value="Asus"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-15 02:27:50 "/>
-        <attribute name="created" value="QXN1cztERVNLVE9QLVVJNFRGR0Y7MjAyNi0xMi0xMjsiMTE6NTY6MTMgIjsyNjg4"/>
-        <attribute name="edited" value="QXN1cztERVNLVE9QLVVJNFRGR0Y7MjAyNi0xMi0xNTsiMDI6Mjc6NTAgIjs2OzI4MDM="/>
+        <attribute name="saved" value="2026-12-17 03:40:27 "/>
+        <attribute name="created" value="QXN1cztERVNLVE9QLVVJNFRGR0Y7MjAyNi0xMi0xNzsiMDM6MzQ6MTkgIjsyNjk2"/>
+        <attribute name="edited" value="QXN1cztERVNLVE9QLVVJNFRGR0Y7MjAyNi0xMi0xNzsiMDM6MzU6MzMgIjsxO0FzdXM7REVTS1RPUC1VSTRURkdGOzIwMjYtMTItMTI7IjExOjU2OjEzICI7c2Nob29sLWJlbGxzLmZwcmc7NzMwNw=="/>
+        <attribute name="edited" value="QXN1cztERVNLVE9QLVVJNFRGR0Y7MjAyNi0xMi0xNzsiMDM6NDA6MjcgIjsxOzI4MDA="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -24,9 +25,45 @@
                 <input variable="hour"/>
             </while>
             <input variable="minute"/>
+            <while expression="minute &lt; 0 or minute &gt; 59">
+                <if expression="minute &lt; 0 or minute &gt; 59">
+                    <then>
+                        <output expression="&quot;&#1052;&#1080;&#1085;&#1091;&#1090;&#1099; &#1086;&#1090; 0 &#1076;&#1086; 59&quot;" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <input variable="minute"/>
+            </while>
             <input variable="lenght"/>
+            <while expression="lenght &lt; 30 or lenght &gt; 90">
+                <if expression="lenght &lt; 30 or lenght &gt; 90">
+                    <then>
+                        <output expression="&quot;&#1044;&#1083;&#1080;&#1090;&#1077;&#1083;&#1100;&#1085;&#1086;&#1089;&#1090;&#1100; &#1091;&#1088;&#1086;&#1082;&#1072; &#1086;&#1090; 30 &#1076;&#1086; 90 &#1084;&#1080;&#1085;&#1091;&#1090;&quot;" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <input variable="lenght"/>
+            </while>
             <input variable="pause"/>
+            <while expression="pause &lt; 5 or pause &gt; 30">
+                <if expression="pause &lt; 5 or pause &gt; 30">
+                    <then>
+                        <output expression="&quot;&#1044;&#1083;&#1080;&#1090;&#1077;&#1083;&#1100;&#1085;&#1086;&#1089;&#1090;&#1100; &#1087;&#1077;&#1088;&#1077;&#1084;&#1077;&#1085;&#1099; &#1086;&#1090; 5 &#1076;&#1086; 30 &#1084;&#1080;&#1085;&#1091;&#1090;&quot;" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <input variable="pause"/>
+            </while>
             <input variable="lessons"/>
+            <while expression="lessons &lt; 1 or lessons &gt; 8">
+                <if expression="lessons &lt; 1 or lessons &gt; 8">
+                    <then>
+                        <output expression="&quot;&#1059;&#1088;&#1086;&#1082;&#1080; &#1086;&#1090; 1 &#1076;&#1086; 8 &#1096;&#1090;&#1091;&#1082; &#1074; &#1076;&#1077;&#1085;&#1100; &quot;" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <input variable="lessons"/>
+            </while>
             <assign variable="t" expression="hour * 60 + minute"/>
             <for variable="i" start="1" end="lessons" direction="inc" step="1">
                 <if expression="t% 60 &lt; 10">
@@ -60,7 +97,6 @@
                 </if>
                 <output expression="&quot;&#1059;&#1088;&#1086;&#1082; &quot; &amp; i &amp; &quot;: &quot; &amp; startt &amp; &quot; - &quot; &amp; endt" newline="True"/>
             </for>
-            <output expression="&quot;&#1055;&#1086;&#1089;&#1083;&#1077;&#1076;&#1085;&#1080;&#1081; &#1079;&#1074;&#1086;&#1085;&#1086;&#1082;: &quot; &amp; endt" newline="True"/>
         </body>
     </function>
 </flowgorithm>
