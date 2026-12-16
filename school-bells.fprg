@@ -4,10 +4,10 @@
         <attribute name="name" value="school-bells"/>
         <attribute name="authors" value="Asus"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-17 03:40:27 "/>
+        <attribute name="saved" value="2026-12-17 04:03:50 "/>
         <attribute name="created" value="QXN1cztERVNLVE9QLVVJNFRGR0Y7MjAyNi0xMi0xNzsiMDM6MzQ6MTkgIjsyNjk2"/>
         <attribute name="edited" value="QXN1cztERVNLVE9QLVVJNFRGR0Y7MjAyNi0xMi0xNzsiMDM6MzU6MzMgIjsxO0FzdXM7REVTS1RPUC1VSTRURkdGOzIwMjYtMTItMTI7IjExOjU2OjEzICI7c2Nob29sLWJlbGxzLmZwcmc7NzMwNw=="/>
-        <attribute name="edited" value="QXN1cztERVNLVE9QLVVJNFRGR0Y7MjAyNi0xMi0xNzsiMDM6NDA6MjcgIjsxOzI4MDA="/>
+        <attribute name="edited" value="QXN1cztERVNLVE9QLVVJNFRGR0Y7MjAyNi0xMi0xNzsiMDQ6MDM6NTAgIjsyOzI3OTc="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -97,6 +97,7 @@
                 </if>
                 <output expression="&quot;&#1059;&#1088;&#1086;&#1082; &quot; &amp; i &amp; &quot;: &quot; &amp; startt &amp; &quot; - &quot; &amp; endt" newline="True"/>
             </for>
+            <output expression="&quot;&#1055;&#1086;&#1089;&#1083;&#1077;&#1076;&#1085;&#1080;&#1081; &#1079;&#1074;&#1086;&#1085;&#1086;&#1082;: &quot; &amp; endt" newline="True"/>
         </body>
     </function>
 </flowgorithm>
